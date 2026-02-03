@@ -11,7 +11,7 @@ export default function Header() {
             <div className="rounded-lg bg-primary p-1.5">
               <Sparkles className="h-5 w-5 text-primary-foreground" />
             </div>
-            <span className="text-xl font-bold tracking-tight hidden sm:inline-block">SalesHero AI</span>
+            <span className="text-xl font-bold tracking-tight hidden sm:inline-block">Solidroad</span>
           </Link>
         </div>
 

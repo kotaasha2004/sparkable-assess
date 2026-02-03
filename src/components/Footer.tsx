@@ -40,7 +40,7 @@ export default function Footer() {
                             <div className="rounded-lg bg-primary p-2">
                                 <Sparkles className="h-6 w-6 text-primary-foreground" />
                             </div>
-                            <span className="text-xl font-bold tracking-tight">SalesHero AI</span>
+                            <span className="text-xl font-bold tracking-tight">Solidroad</span>
                         </div>
                         <p className="max-w-xs text-sm leading-6 text-muted-foreground">
                             Revolutionizing sales training with hyper-realistic AI roleplays. Built for teams that close more.
@@ -111,7 +111,7 @@ export default function Footer() {
                 </div>
                 <div className="mt-16 border-t border-border pt-8 sm:mt-20 lg:mt-24">
                     <p className="text-xs leading-5 text-muted-foreground">
-                        &copy; {new Date().getFullYear()} SalesHero AI Inc. All rights reserved.
+                        &copy; {new Date().getFullYear()} Solidroad Inc. All rights reserved.
                     </p>
                 </div>
             </div>
